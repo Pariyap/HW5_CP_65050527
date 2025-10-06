@@ -55,6 +55,7 @@ public class StudentServlet extends HttpServlet {
                 
                 studentTable.insertStudent(stu); 
                 request.setAttribute("successMessage", "Student added ");
+                request.setAttribute("recentStudent", stu);
 
                 
                 List<Student> all = studentTable.findAllStudent(); 

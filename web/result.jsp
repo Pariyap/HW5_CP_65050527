@@ -8,6 +8,12 @@
     </head>
     <body>
         <h2><%= request.getAttribute("successMessage") %></h2>
+        <%
+            Student rc = (Student) request.getAttribute("recentStudent"); 
+        %>
+        <h2><%= rc.getStudentId() %></h2>
+        <h2><%= rc.getStudentName() %></h2>
+        <h2><%= rc.getGpa() %></h2>
 
         <%
             Student s = (Student) request.getAttribute("newStudent");
