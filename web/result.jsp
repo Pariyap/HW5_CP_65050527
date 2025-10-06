@@ -18,7 +18,7 @@
                 <tr>
                     <td><%= s.getStudentId() %></td>
                     <td><%= s.getStudentName() %></td>
-                    <td><%= s.getStudentGpa() %></td>
+                    <td><%= s.getGpa() %></td>
                 </tr>
             </table>
         <%
