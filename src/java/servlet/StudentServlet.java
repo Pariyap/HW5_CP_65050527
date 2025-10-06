@@ -64,9 +64,7 @@ public class StudentServlet extends HttpServlet {
             }
         }
         catch (Exception e) {
-            request.setAttribute("errorMessage", "error kraf baby: " + e.getMessage());
-            
-            
+             
             List<Student> all = studentTable.findAllStudent(); 
             request.setAttribute("students", all);
             
